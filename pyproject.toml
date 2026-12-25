@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "fopost-fastapi"
-version = "0.2.0"
+version = "0.3.0"
 description = "Official FastAPI integration for the FoPost API. Dependency injection, settings, webhooks, and error handling on top of the fopost SDK."
 readme = "README.md"
 license = "MIT"
@@ -34,7 +34,7 @@ classifiers = [
   "Typing :: Typed",
 ]
 dependencies = [
-  "fopost>=0.3,<1.0",
+  "fopost>=0.4,<0.5",
   "fastapi>=0.110",
   "pydantic>=2",
   "pydantic-settings>=2",
